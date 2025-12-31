@@ -2,6 +2,5 @@
 
 **Have fun with xrdpy!**
 
-**Best wishes,**
-
+**Best wishes,** 
 **xrdpy Team**
