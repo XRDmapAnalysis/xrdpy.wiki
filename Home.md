@@ -16,6 +16,6 @@ Welcome to the `xrdpy` wiki!
 
 3. class plottings
    3.1 xrd_plot()
-   3.2 save_figure(
+   3.2 save_figure()
 
 ```
